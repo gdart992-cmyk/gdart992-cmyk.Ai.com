@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1020;
+  color: #eaf0ff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.bg-glow {
+  position: fixed;
+  inset: auto auto 10% 10%;
+  width: 28rem;
+  height: 28rem;
+  background: radial-gradient(circle, rgba(90, 120, 255, 0.22), transparent 65%);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+.topbar, .hero, .footer {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  background: linear-gradient(135deg, #6d7cff, #59d8ff);
+  color: #08101f;
+  box-shadow: 0 10px 30px rgba(89, 216, 255, 0.18);
+}
+
+.brand h1 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.brand p {
+  margin: 3px 0 0;
+  color: #9fb0d8;
+  font-size: 0.92rem;
+}
+
+.chip {
+  text-decoration: none;
+  color: #eaf0ff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+  align-items: center;
+  padding: 34px 0 48px;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  color: #b8c8f6;
+  font-size: 0.9rem;
+}
+
+.hero-copy h2 {
+  font-size: clamp(2.3rem, 5vw, 4.3rem);
+  line-height: 1.02;
+  margin: 0 0 16px;
+}
+
+.hero-copy p {
+  max-width: 58ch;
+  color: #c7d2f1;
+  line-height: 1.7;
+  margin: 0 0 24px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #eaf0ff;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.button.primary {
+  background: linear-gradient(135deg, #6d7cff, #59d8ff);
+  color: #07101e;
+  font-weight: 700;
+}
+
+.features {
+  margin: 0;
+  padding-left: 18px;
+  color: #c7d2f1;
+  line-height: 1.9;
+}
+
+.panel {
+  border-radius: 28px;
+  background: rgba(11, 16, 32, 0.72);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(16px);
+  padding: 18px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9fb0d8;
+  margin-bottom: 14px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #59d8ff;
+  box-shadow: 0 0 0 6px rgba(89, 216, 255, 0.12);
+}
+
+.chat {
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 6px 2px 18px;
+}
+
+.msg {
+  max-width: 85%;
+  padding: 12px 14px;
+  border-radius: 18px;
+  line-height: 1.5;
+}
+
+.msg.bot {
+  align-self: flex-start;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.msg.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #6d7cff, #59d8ff);
+  color: #07101e;
+  font-weight: 600;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.composer input {
+  flex: 1;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: #eaf0ff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  outline: none;
+}
+
+.composer input::placeholder {
+  color: #8fa2cc;
+}
+
+.composer button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #6d7cff, #59d8ff);
+  color: #07101e;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.footer {
+  padding: 0 0 24px;
+  color: #91a2ca;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar {
+    gap: 12px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .chat {
+    min-height: 280px;
+  }
+
+  .composer {
+    flex-direction: column;
+  }
+
+  .composer button {
+    width: 100%;
+  }
+}

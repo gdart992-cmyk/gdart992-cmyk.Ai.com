@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ai — Real AI Assistant</title>
+  <meta name="description" content="Ai is a clean, modern AI assistant website starter for GitHub Pages." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">Ai</div>
+      <div>
+        <h1>Ai</h1>
+        <p>Real AI assistant</p>
+      </div>
+    </div>
+    <a class="chip" href="#chat">Try demo</a>
+  </header>
+
+  <main class="hero">
+    <section class="hero-copy">
+      <span class="badge">GitHub-ready website</span>
+      <h2>Your clean AI assistant landing page</h2>
+      <p>
+        Build your app with a simple, modern front end for <strong>Ai</strong>.
+        It is ready for GitHub Pages and can later connect to a real AI backend.
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="#chat">Open demo</a>
+        <a class="button" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+
+      <ul class="features">
+        <li>Fast and mobile-friendly</li>
+        <li>Clean assistant-style UI</li>
+        <li>Easy to edit and deploy</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="chat" aria-label="AI demo">
+      <div class="panel-header">
+        <span class="dot"></span>
+        <span>Ai Assistant</span>
+      </div>
+
+      <div class="chat" id="chatWindow">
+        <div class="msg bot">Hello, I am Ai. Ask me anything.</div>
+        <div class="msg user">What can you do?</div>
+        <div class="msg bot">I can answer questions, help with code, and chat like a real assistant.</div>
+      </div>
+
+      <form class="composer" id="chatForm">
+        <input id="userInput" type="text" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made for your GitHub app starter.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
